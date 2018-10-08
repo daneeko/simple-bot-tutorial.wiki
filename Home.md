@@ -35,7 +35,7 @@ Now, inside the `Main`, you're gonna need to put this code;
             Console.WriteLine("Connected.");
             Console.Read();
 ```
-It's essentially the entire connection process for the bot. Fill in the credentials for email, pass and worldid, but before testing it, you're gonna have to add the `OnMessage` method. 
+It's essentially the entire connection process for the bot, but before testing it, you're gonna have to add the `OnMessage` method. 
 ```C#
 static void OnMessage(object sender, Message m)
 {
@@ -73,4 +73,4 @@ namespace TutorialBot
     }
 }
 ```
- 
+So, now you can test it to make sure it works. Does it work? Good! You can move on to the next page.
