@@ -1,7 +1,5 @@
 So, you wanna make some cool bots on your own, huh? Well this is the right place to start!
 
-Before even making anything, you're gonna want to set up the connection.
-
 # Getting started #
 
 Before doing this, you should probably get some basic understanding of C#. I'd recommend using SoloLearn.
@@ -15,7 +13,7 @@ at the very top of your code. Now you can use PlayerIO in your code.
 
 # Connecting #
 
-For the sake of this tutorial, were only gonna use normal authentication from the main site. If you wanna connect via Facebook, ArmorGames, Kongregate or Mousebreaker, I recommend using/reading the source of Rabbit by Decagon/Hexagon [here.](https://github.com/Decagon/Rabbit/tree/master/Auth)
+For the sake of this tutorial, were only gonna use normal authentication from the main site. If you wanna connect via Facebook, ArmorGames, Kongregate or Mousebreaker, use/read the source of Rabbit by Decagon/Hexagon [here.](https://github.com/Decagon/Rabbit/tree/master/Auth)
 
 First things first, you're gonna need to declare a connection and a client, between the `class Program` and the `static void Main(string[] args)`, like this:
 ```C#   
